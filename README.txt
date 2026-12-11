@@ -20,7 +20,7 @@ WHAT IS IN THE FILE
 The map, its styling and the data it carries are in here, so you can copy it
 anywhere. What it reads from the web is listed under PRIVACY.
 
-This map is 9.1 MB and contains 31 map features.
+This map is 9.4 MB and contains 32 map features.
 
 
 PRIVACY
